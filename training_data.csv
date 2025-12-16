@@ -1,0 +1,11 @@
+Tweet,Sentiment,Emotion
+"I am very happy today!",Positive,Happy
+"This is so sad and disappointing.",Negative,Sad
+"I am extremely angry right now.",Negative,Angry
+"I love this new AI tool.",Positive,Happy
+"I feel scared about the results.",Negative,Fear
+"What a neutral day, nothing special.",Neutral,Neutral
+"Excited for the weekend!",Positive,Excited
+"Frustrated with this traffic.",Negative,Angry
+"Grateful for my friends.",Positive,Grateful
+"Worried about the weather.",Negative,Worried
