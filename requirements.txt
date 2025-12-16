@@ -1,0 +1,8 @@
+pandas
+numpy
+snscrape
+nltk
+scikit-learn
+joblib
+tqdm
+twscrape
